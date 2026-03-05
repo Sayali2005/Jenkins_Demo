@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DevOps Tools - Jenkins & Build Tools</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background: #1abc9c;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        nav button:hover {
+            background: #16a085;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .section {
+            display: none;
+            background: white;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DevOps Tools Overview</h1>
+        <p>Jenkins and Java Build Tools</p>
+    </header>
+
+    <nav>
+        <button onclick="showSection('jenkins')">Jenkins</button>
+        <button onclick="showSection('maven')">Maven</button>
+        <button onclick="showSection('gradle')">Gradle</button>
+        <button onclick="showSection('ant')">Ant</button>
+    </nav>
+
+    <div class="container">
+
+        <div id="jenkins" class="section active">
+            <h2>Jenkins</h2>
+            <p>
+                Jenkins is an open-source automation server used for Continuous Integration (CI)
+                and Continuous Delivery (CD). It helps developers automatically build, test,
+                and deploy applications.
+            </p>
+            <ul>
+                <li>Automates software development workflows</li>
+                <li>Supports thousands of plugins</li>
+                <li>Integrates with Git, Docker, Kubernetes, and more</li>
+            </ul>
+        </div>
+
+        <div id="maven" class="section">
+            <h2>Maven</h2>
+            <p>
+                Apache Maven is a build automation tool mainly used for Java projects.
+                It manages project dependencies and builds using a file called <b>pom.xml</b>.
+            </p>
+            <ul>
+                <li>Dependency management</li>
+                <li>Standard project structure</li>
+                <li>Automated build lifecycle</li>
+            </ul>
+        </div>
+
+        <div id="gradle" class="section">
+            <h2>Gradle</h2>
+            <p>
+                Gradle is a modern build automation tool that uses Groovy or Kotlin DSL.
+                It is faster and more flexible compared to Maven.
+            </p>
+            <ul>
+                <li>Incremental builds</li>
+                <li>High performance</li>
+                <li>Used for Android development</li>
+            </ul>
+        </div>
+
+        <div id="ant" class="section">
+            <h2>Ant</h2>
+            <p>
+                Apache Ant is one of the earliest Java build tools. It uses XML files
+                (build.xml) to describe the build process.
+            </p>
+            <ul>
+                <li>Task-based build system</li>
+                <li>Highly customizable</li>
+                <li>Less automated dependency management</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+
+            let sections = document.querySelectorAll(".section");
+
+            sections.forEach(function (section) {
+                section.classList.remove("active");
+            });
+
+            document.getElementById(sectionId).classList.add("active");
+
+        }
+    </script>
+
+</body>
+
+</html>
